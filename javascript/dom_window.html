@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom = soma</title>
+</head>
+<body>
+    <button onclick="confirmar()">Excluir item</button>
+</body>
+<script>
+    var primeiroNumero = Number.parseInt(window.prompt("Digite um número:"));
+    var segundoNumero = Number.parseInt(window.prompt("Digite outro número:")); 
+    var soma = primeiroNumero + segundoNumero;
+    window.alert("A soma dos números é " + soma + ".");
+
+    function confirmar()
+    {
+        let confirmacao = window.confirm("Você deseja excluir esse item?");
+
+        if(confirmacao)
+            alert("Você irá excluir o item.");
+        else
+            alert("A operação foi cancelada");
+    }
+</script>
+</html>
