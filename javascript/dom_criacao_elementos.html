@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Criação de Elementos no DOM</title>
+</head>
+<body>
+    <ul id="lista">
+
+    </ul>
+    <ul id="times">
+
+    </ul>
+</body>
+
+<script>
+    var elemento = document.createElement("div");
+    elemento.innerHTML = "<h1>Hello World!!</h1>";
+    elemento.style.backgroundColor = "lightblue";
+    document.body.append(elemento);
+
+    var lista = document.getElementById("lista");
+    var li = document.createElement("li");
+    li.textContent = "Quem somos";
+    lista.appendChild(li);
+
+    times = ["Cruzeiro", "Atlético Mineiro", "Bayer de Monique", "Paris Sant Germant"];
+    var listaDeTimes = document.querySelector("ul#times");
+    
+    for(var i = 0; i < times.length; i++)
+    {
+        var time = times[i];
+        var listItem = document.createElement("li");
+        listItem.innerText = time;
+        listItem.style.border = "1px solid blue";
+        listaDeTimes.appendChild(listItem);
+    }
+</script>
+</html>
